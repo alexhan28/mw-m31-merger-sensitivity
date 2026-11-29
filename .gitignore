@@ -1,0 +1,9 @@
+# manuscript sources contain personal details; not published
+paper/
+note/
+logs/
+# large raw emulator outputs (regenerate with code/run_emulator.py)
+results/emulator_*.npz
+__pycache__/
+*.pyc
+.DS_Store

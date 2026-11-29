@@ -1,0 +1,74 @@
+{
+ "P_S25": 0.5316666666666666,
+ "P_W26": 0.909,
+ "single_switch": {
+  "a: M31 mu_a* centre": 0.010000000000000009,
+  "b: M31 mu_d centre": 0.3383333333333334,
+  "c: M31 PM errors": 0.05066666666666675,
+  "d: M33 PM": -0.016166666666666663,
+  "e: c_M31 prior": -0.02066666666666661
+ },
+ "leave_one_out": {
+  "a: M31 mu_a* centre": 0.01316666666666666,
+  "b: M31 mu_d centre": 0.30233333333333334,
+  "c: M31 PM errors": 0.033333333333333326,
+  "d: M33 PM": 0.028833333333333377,
+  "e: c_M31 prior": 0.025833333333333375
+ },
+ "shapley": {
+  "a: M31 mu_a* centre": 0.01515277777777779,
+  "b: M31 mu_d centre": 0.32000000000000006,
+  "c: M31 PM errors": 0.03879166666666669,
+  "d: M33 PM": 0.004194444444444458,
+  "e: c_M31 prior": -0.0008055555555555359
+ },
+ "shapley_lo": {
+  "a: M31 mu_a* centre": 0.01285208333333332,
+  "b: M31 mu_d centre": 0.3107242361111111,
+  "c: M31 PM errors": 0.03602368055555558,
+  "d: M33 PM": -0.0013170833333333244,
+  "e: c_M31 prior": -0.004002013888888907
+ },
+ "shapley_hi": {
+  "a: M31 mu_a* centre": 0.01780256944444446,
+  "b: M31 mu_d centre": 0.33176611111111115,
+  "c: M31 PM errors": 0.04163347222222221,
+  "d: M33 PM": 0.01046569444444443,
+  "e: c_M31 prior": 0.0029529166666666384
+ },
+ "all_configs": {
+  "S25": 0.5316666666666666,
+  "a: M31 mu_a* centre": 0.5416666666666666,
+  "b: M31 mu_d centre": 0.87,
+  "c: M31 PM errors": 0.5823333333333334,
+  "d: M33 PM": 0.5155,
+  "e: c_M31 prior": 0.511,
+  "a: M31 mu_a* centre;b: M31 mu_d centre": 0.8736666666666667,
+  "a: M31 mu_a* centre;c: M31 PM errors": 0.589,
+  "a: M31 mu_a* centre;d: M33 PM": 0.5491666666666667,
+  "a: M31 mu_a* centre;e: c_M31 prior": 0.519,
+  "b: M31 mu_d centre;c: M31 PM errors": 0.89,
+  "b: M31 mu_d centre;d: M33 PM": 0.834,
+  "b: M31 mu_d centre;e: c_M31 prior": 0.8538333333333333,
+  "c: M31 PM errors;d: M33 PM": 0.558,
+  "c: M31 PM errors;e: c_M31 prior": 0.5506666666666666,
+  "d: M33 PM;e: c_M31 prior": 0.512,
+  "a: M31 mu_a* centre;b: M31 mu_d centre;c: M31 PM errors": 0.888,
+  "a: M31 mu_a* centre;b: M31 mu_d centre;d: M33 PM": 0.8516666666666667,
+  "a: M31 mu_a* centre;b: M31 mu_d centre;e: c_M31 prior": 0.857,
+  "a: M31 mu_a* centre;c: M31 PM errors;d: M33 PM": 0.5971666666666666,
+  "a: M31 mu_a* centre;c: M31 PM errors;e: c_M31 prior": 0.562,
+  "a: M31 mu_a* centre;d: M33 PM;e: c_M31 prior": 0.555,
+  "b: M31 mu_d centre;c: M31 PM errors;d: M33 PM": 0.8675,
+  "b: M31 mu_d centre;c: M31 PM errors;e: c_M31 prior": 0.8775,
+  "b: M31 mu_d centre;d: M33 PM;e: c_M31 prior": 0.8541666666666666,
+  "c: M31 PM errors;d: M33 PM;e: c_M31 prior": 0.563,
+  "a: M31 mu_a* centre;b: M31 mu_d centre;c: M31 PM errors;d: M33 PM": 0.8831666666666667,
+  "a: M31 mu_a* centre;b: M31 mu_d centre;c: M31 PM errors;e: c_M31 prior": 0.8801666666666667,
+  "a: M31 mu_a* centre;b: M31 mu_d centre;d: M33 PM;e: c_M31 prior": 0.8756666666666667,
+  "a: M31 mu_a* centre;c: M31 PM errors;d: M33 PM;e: c_M31 prior": 0.6066666666666667,
+  "b: M31 mu_d centre;c: M31 PM errors;d: M33 PM;e: c_M31 prior": 0.8958333333333334,
+  "a: M31 mu_a* centre;b: M31 mu_d centre;c: M31 PM errors;d: M33 PM;e: c_M31 prior": 0.909
+ },
+ "N": 6000
+}
